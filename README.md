@@ -8,6 +8,15 @@
 
 ## Skills 列表
 
+### 0. github-operations
+GitHub操作指南，包含：
+- Token管理（Classic vs Fine-grained）
+- 仓库创建、推送、删除
+- Git远程配置
+- GitHub API调用
+- 常见问题排查
+- 安全最佳实践
+
 ### 1. java-architecture
 企业级Java系统架构设计指南，包括：
 - 分层架构模式
